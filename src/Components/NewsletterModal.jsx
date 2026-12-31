@@ -1,13 +1,16 @@
 import { Mail, XCircle } from "lucide-react";
 import "./NewsletterModal.css";
 
-const NewsletterModal = () => {
+const NewsletterModal = ({onClose}) => {
+
+
+
   return (
-    <div className="modalContainer">
-      <div className="modalCard">
+    <div className="modalContainer" onClick={onClose}>
+      <div className="modalCard" onClick={(event) =>{event.stopPropagation()}}>
         <div className="modalIcon">
           <Mail size={60} style={{color: "#84784e"}}/>
-          <XCircle id="xIcon"/>
+          <XCircle id="xIcon" onClick={onClose}/>
         </div>
 
         <div className="modalContent">

@@ -25,7 +25,7 @@ const NewsletterModal = ({ onClose }) => {
                 <div className="modalContent">
                     <div className="modalText">
                         <h3>Subscribe to our Newsletter</h3>
-                        <p>Join our list to be first to see new collections, <br /> and special offers.</p>
+                        <p>Join our list to be first to see new collections, and special offers.</p>
                     </div>
 
                     <div className="modalBtn">

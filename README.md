@@ -54,6 +54,8 @@ I built reusable Figma components to practice: the desktop and mobile navbars, t
 
 **Responsive navbar:** on small screens it becomes a menu that slides down, with an overlay behind it. The icon switches between menu and close, and the menu closes when a link is clicked.
 
+**Newsletter popup:** appears on the Home page after 3 seconds. Clicking "Subscribe" shows a thank-you message (demo only, no data is sent). Close it with the x or clicking the background, and `localStorage` remembers not to show it again.
+
 ## Built with
 
 - React

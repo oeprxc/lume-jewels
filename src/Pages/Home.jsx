@@ -27,7 +27,6 @@ const Home = () => {
         }, 3000)
         return () => clearTimeout(timer)
     }, [])
-    localStorage.removeItem("newsletterClosed")
 
     return (
         <>

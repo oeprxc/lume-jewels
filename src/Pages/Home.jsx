@@ -9,6 +9,7 @@ const Home = () => {
 
     const closeModal = () => {
         setIsOpen(false)
+        localStorage.setItem("newsletterClosed", "true")
     }
 
     let modalPopup;
@@ -19,6 +20,8 @@ const Home = () => {
     }
 
     useEffect(() => {
+        const newsletterClosed = localStorage.getItem("newsletterClosed")
+        if (newsletterClosed === "true") return;
         const timer = setTimeout(() => {
             setIsOpen(true)
         }, 3000)
